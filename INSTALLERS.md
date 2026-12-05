@@ -2,6 +2,12 @@
 
 Version / 版: `v0.1.0` (2026-10-26) - https://github.com/aon-co-jp/sample-maid/releases/tag/v0.1.0
 
+## Windows
+
+| File | Size | SHA-256 |
+|---|---|---|
+| [sample-maid-windows-x86_64-setup.exe](https://github.com/aon-co-jp/sample-maid/releases/download/v0.1.0/sample-maid-windows-x86_64-setup.exe) | 2.3 MB | e4e36a9f130896aa9646a97d8033abaa120e46193c11153dd1d4c72be6e0e958 |
+
 ## Other / その他
 
 | File | Size | SHA-256 |
